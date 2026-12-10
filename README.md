@@ -1,5 +1,5 @@
 # Marine heatwaves and warming in Irish waters
-figures/5_linkedin_card.png
+![Summary](figures/5_linkedin_card.png)
 
 A self-directed learning project analysing 32 years of satellite sea surface temperature (SST) around Ireland: how fast the sea is warming, where, and how often marine heatwaves occur.
 
