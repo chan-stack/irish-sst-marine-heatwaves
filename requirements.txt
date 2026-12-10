@@ -1,0 +1,7 @@
+copernicusmarine
+xarray
+netcdf4
+matplotlib
+pandas
+numpy
+scipy
