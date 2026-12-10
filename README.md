@@ -17,10 +17,10 @@ E.U. Copernicus Marine Service Information, https://doi.org/10.48670/moi-00153
 4. Warming trend: linear fit to yearly means, with a 95% range. Per-grid-cell trends shown as a map.
 
 ## Key results
-- Area-average warming: 0.09 °C per decade, with an approximate 95% range of ±0.10 — the range includes zero, so the trend is not clearly separated from natural variability over this period. [Update if you re-run with a longer record.]
+- Area-average warming: 0.17 °C per decade, approximate 95% range ±0.07 (about 0.10 to 0.24). Over this 43-year record the range excludes zero, so the warming is distinguishable from year-to-year variability.
 - 42 marine heatwave events; the longest lasted 72 days (from 7 Aug 2003).
 - Warming is strongest in the Irish Sea and Celtic Sea and weaker along parts of the west and south-west coast.
-- [Add your finding about 2007 once you have checked it.]
+- 2007 has the most heatwave days (141), but they come from five moderate events spread across the year, the strongest being +1.4 °C in April–May. The single strongest event in the record is the 64-day heatwave of May–July 2023, peaking at +2.9 °C.
 
 ## Limitations
 - Satellite analysis product, less reliable near the coast.
@@ -35,4 +35,4 @@ E.U. Copernicus Marine Service Information, https://doi.org/10.48670/moi-00153
 3. Open `irish_sst_marine_heatwaves.ipynb` and run the cells in order (the first download cell has a TEST_MODE switch).
 
 ## About
-Self-directed project by [Your name]. [LinkedIn link]
+Self-directed project by Chandhiny Ramachandran.
